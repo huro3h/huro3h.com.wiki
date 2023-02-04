@@ -1,10 +1,13 @@
-`.well-known` ディレクトリ以下に `nostr.json` 追加  
+#### `.well-known` ディレクトリ以下に `nostr.json` 追加  
+- Publick Key を hex 形式に変換する必要あり。
+- https://damus.io/key/  
+  
 https://github.com/huro3h/huro3h.com/blob/master/.well-known/nostr.json  
   
-`_config.yml` 追加  
+#### `_config.yml` 追加  
 https://github.com/huro3h/huro3h.com/blob/master/_config.yml  
   
-`https://<your-domain>/.well-known/nostr.json` にアクセスして `nostr.json` で設定した内容が返ってきたらOK  
+#### `https://<your-domain>/.well-known/nostr.json` にアクセスして `nostr.json` で設定した内容が返ってきたらOK  
 https://huro3h.com/.well-known/nostr.json  
 
   
