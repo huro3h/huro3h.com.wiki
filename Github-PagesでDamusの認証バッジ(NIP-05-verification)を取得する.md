@@ -1,11 +1,3 @@
-(Draft: 参考にしたページ)  
-  
-Nostr NIP-05 verification with GitHub Pages  
-https://mutatrum.com/nostr-verification-through-github-pages/  
-  
-ブログで使っている自分のドメイン（とサーバ）で NIP-05 認証する  
-https://chalow.net/2023-02-04-1.html  
-  
 `.well-known` ディレクトリ以下に `nostr.json` 追加  
 https://github.com/huro3h/huro3h.com/blob/master/.well-known/nostr.json  
   
@@ -28,6 +20,13 @@ https://huro3h.com/.well-known/nostr.json
   
 (画像)  
   
-<img width="300" alt="ss 1" src="https://user-images.githubusercontent.com/16791696/216769954-95fa8e43-9c02-4b30-86eb-f1ae8877d8ca.png">
+<img width="100" alt="ss 1" src="https://user-images.githubusercontent.com/16791696/216769954-95fa8e43-9c02-4b30-86eb-f1ae8877d8ca.png">
 
+(Draft: 参考にしたページ)  
+  
+Nostr NIP-05 verification with GitHub Pages  
+https://mutatrum.com/nostr-verification-through-github-pages/  
+  
+ブログで使っている自分のドメイン（とサーバ）で NIP-05 認証する  
+https://chalow.net/2023-02-04-1.html  
 
