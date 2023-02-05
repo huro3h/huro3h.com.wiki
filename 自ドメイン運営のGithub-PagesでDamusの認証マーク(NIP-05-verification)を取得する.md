@@ -21,4 +21,7 @@ https://github.com/nostr-protocol/nips/blob/master/05.md
     
 ブログで使っている自分のドメイン（とサーバ）で NIP-05 認証する  
 https://chalow.net/2023-02-04-1.html  
+  
+GitHub Pages サイトのカスタムドメインを設定する - GitHub Docs  
+https://docs.github.com/ja/pages/configuring-a-custom-domain-for-your-github-pages-site
 
