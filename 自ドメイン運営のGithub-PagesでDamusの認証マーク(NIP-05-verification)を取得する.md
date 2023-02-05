@@ -15,7 +15,10 @@ https://huro3h.com/.well-known/nostr.json
   
 Nostr NIP-05 verification with GitHub Pages  
 https://mutatrum.com/nostr-verification-through-github-pages/  
-  
+
+nips/05.md at master · nostr-protocol/nips  
+https://github.com/nostr-protocol/nips/blob/master/05.md  
+    
 ブログで使っている自分のドメイン（とサーバ）で NIP-05 認証する  
 https://chalow.net/2023-02-04-1.html  
 
