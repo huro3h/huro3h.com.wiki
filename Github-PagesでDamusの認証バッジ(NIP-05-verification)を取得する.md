@@ -10,10 +10,6 @@ https://github.com/huro3h/huro3h.com/blob/master/_config.yml
 #### `https://<your-domain>/.well-known/nostr.json` にアクセスして `nostr.json` で設定した内容が返ってきたらOK  
 https://huro3h.com/.well-known/nostr.json  
 
-  
-#### (画像)  
-  
-<img width="300" alt="ss 1" src="https://user-images.githubusercontent.com/16791696/216769954-95fa8e43-9c02-4b30-86eb-f1ae8877d8ca.png">
 
 #### (参考)  
   
